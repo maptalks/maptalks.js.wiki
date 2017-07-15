@@ -99,13 +99,13 @@ maptalks中的Mixin有[Eventable](https://github.com/maptalks/maptalks.js/blob/m
 
 ## options
 
-`**options**`是一个特殊属性, 当你设置options时, 它不会覆盖类或父类的options而是与其合并. options特别适合用来管理类的配置项与配置项默认值.
+options是一个特殊属性, 当你设置options时, 它不会覆盖类或父类的options而是与其合并. options特别适合用来管理类的配置项与配置项默认值.
 
 * 在类上定义默认的options:
 
 ```javascript
 class MyClass extends maptalks.Class { }
-// 用mergeOptions定义MyClass上的默认options
+// 定义MyClass上的默认options
 MyClass.mergeOptions({
     option1: 'foo',
     option2: 'bar'
@@ -141,7 +141,7 @@ const a = new Foo({bla: 10});
 a.options; // {foo: 'bar', bla: 10}
 ```
 
-* 对象创建后, 我们用`**config**`方法来设置options, 例如:
+* 对象创建后, 我们用`config`方法来设置options, 例如:
 ```javascript
 /*
 class MyClass extends maptalks.Class {
@@ -168,7 +168,7 @@ a.options; // {foo: 'barar', bla: 20}
 
 ## 其他类操作方法
 
-* `**include**`方法
+* `include`方法
 
 `include`类似Mixin, 可以用来在类上定义新的类方法, 例如
 ```javascript
@@ -184,7 +184,7 @@ a.fooFunc();
 ```
 `include`与Mixin不同的是, 一般用`include`定义只在`MyClass`中使用的方法, Mixin用于多重继承.
 
-* `**addInitHook**`方法
+* `addInitHook`方法
 
 在插件开发时, 如果需要在创建类的对象时执行一些附加逻辑, 此时可以用`addInitHook`方法添加钩子方法, 添加的钩子方法会在执行类的构造函数时被调用, 例如:
 
