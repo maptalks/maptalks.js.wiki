@@ -16,7 +16,7 @@ You can use layers to draw simple points/lines/polygons, load 3D terrain data, o
 
 [API](https://maptalks.github.io/maptalks.js/api/0.x/TileLayer.html) | [Examples](http://maptalks.github.io/examples/en/tilelayer-projection/canvas-renderer/#tilelayer-projection_canvas-renderer)
 
-To display raster tiles, TileLayer uses different [[Tile System|tile-system]]([API](https://maptalks.github.io/docs/api/TileSystem.html)) to load tiles from different coordinate systems.
+To display raster tiles, TileLayer uses different [[Tile System|tile-system]]([API](https://maptalks.github.io/maptalks.js/api/0.x/TileSystem.html)) to load tiles from different coordinate systems.
 
 ## VectorLayer
 
