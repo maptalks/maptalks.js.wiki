@@ -1,6 +1,6 @@
 This doc is about how to create a maptalks plugin project, and publish it on github and npm to share with community.
 
-The project structure is based on the plugin scaffold project [maptalks-plugin](https://github.com/maptalks/maptalks-plugin), you can also use your own structure you familiar with.
+The project structure is based on the plugin scaffold project [*maptalks-plugin*](https://github.com/maptalks/maptalks-plugin), you can also use your own structure you familiar with.
 
 # Index
 
@@ -30,10 +30,8 @@ Plugins are usually named in lower case with prefix `maptalks.`, for example, `m
 ```shell
     |-- .babelrc            # babel config    
     |-- .gitignore
-    |-- .npmignore
     |-- gulpfile.js         # gulp scripts
     |-- index.js            # main entry of source
-    |-- LICENSE             # LICENSE
     |-- package.json        # package.json
     |-- README.md       
     |-- dist                # distribution folder
@@ -68,15 +66,9 @@ If your plugin is a simple one, you can write all your code in the index.js, lik
 // index.js
 import * as maptalks from 'maptalks';
 
-export default class MyLayer extends maptalks.Layer {
-    ...
+export class HelloLayer extends maptalks.Layer {
+    //...
 }
-
-class MyLayerRenderer extends maptalks.renderer.CanvasRenderer {
-    ...
-}
-
-MyLayer.registerRenderer('canvas', MyLayerRenderer);
 ```
 
 If your plugin is complicated, you can organize the source files in "./src" folder, and export API in index.js, e.g.
@@ -95,9 +87,9 @@ You can use maptalks's [eslint rules](https://github.com/maptalks/eslint-config-
 
 # Transpile and package
 
-After finish code writing, you can use gulp script to build your source files and package them for distribution.
+After finishing your code writing, you can use gulp script to build your source files and package them for distribution.
 
-The scaffold project provides a `gulpfile.js` to automate these tasks, [gulp](http://gulpjs.com/) is a great build flow tool.
+*maptalks-plugin* provides a `gulpfile.js` to automate these tasks.
 
 The predefined tasks in gulpfile for building are:
 
@@ -105,7 +97,7 @@ The predefined tasks in gulpfile for building are:
 ```shell
 gulp build
 ```
-The scaffold project uses babel for ES5 transpiling and rollup for packaging, sources files will be transpiled and packaged to `maptalks.myplugin.js` in "./dist" folder.
+*maptalks-plugin* uses babel for ES5 transpiling and rollup for packaging, sources files will be transpiled and packaged to `maptalks.myplugin.js` in "./dist" folder.
 
 * Compress and gzip
 ```shell
@@ -122,15 +114,11 @@ gulp watch
 
 Test is required for a high-quality project.
 
-[maptalks.js](https://github.com/maptalks/maptalks.js) and our plugins use [mocha](https://mochajs.org/) and [karma](https://karma-runner.github.io/) to write tests. They are great, and you can take a look if interested.
+You can choose any testing framework to write your tests. [maptalks.js](https://github.com/maptalks/maptalks.js) and some plugins use [mocha](https://mochajs.org/) and [karma](https://karma-runner.github.io/). You can take a look if interested.
 
-The `maptalks-build-helpers` in scaffold project's devDependencies adds karma in default as a devDependency, and provides a utility class `TestHelper` to manipulate karma.
+`maptalks-build-helpers` in *maptalks-plugin*'s devDependencies adds karma in default as a devDependency, and provides a utility class `TestHelper` to run karma.
 
-Some best practises about test program:
-* Test codes are stored in "./test" folder in convention
-* Add `test` script in package.json's scripts section, then you can use `npm test` to run the tests.
-
-In gulpfile.js, there are 2 commented tasks about tests:
+In gulpfile.js, there are 2 commented tasks for testing:
 
 * Start karma and run the tests
 ```shell
@@ -143,8 +131,6 @@ $ gulp tdd
 ```
 
 # Publish to github
-
-Now you completed your works, and want to share it with the world, you can publish it to github.
 
 At first, git init:
 
@@ -187,7 +173,7 @@ Zip files in "./dist" with file name `maptalks.myplugin-0.1.0.zip`, and upload i
 ```shell
 npm publish
 ```
-Publish it to npm, then others can install your plugin by `npm install maptalks.myplugin --save`.
+Publish it to npm, then others can install your plugin by `npm install maptalks.myplugin`.
 
 
 # Continuous integration
