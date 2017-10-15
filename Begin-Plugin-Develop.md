@@ -10,7 +10,7 @@ The project structure is based on the plugin scaffold project [maptalks-plugin](
 4. [Write code](#write-code)
     * [Lint](#lint)
 5. [Transpile-and-package](#transpile-and-package)
-6. [Test](#Test)
+6. [Test](#test)
 7. [Publish to github](#publish-to-github)
 8. [Publish to npm](#publish-to-npm)
 9. [Continuous Integration](#continuous-integration)
