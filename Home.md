@@ -38,7 +38,7 @@ npm install maptalks --save
 
 ## Supported Environments
 
-Maptalks supports the following browsers
+Maptalks supports the following
 * Modern browsers and IE9+ (only IE11 for 3D features)
 * Mobile browsers
 * Node >= 4.x
