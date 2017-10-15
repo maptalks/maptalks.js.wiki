@@ -1,6 +1,6 @@
 This doc is about how to create a maptalks plugin project, and publish it on github and npm to share with community.
 
-The project structure is based on the plugin scaffold project [*maptalks-plugin*](https://github.com/maptalks/maptalks-plugin), you can also use your own structure you familiar with.
+The project structure is based on the plugin scaffold project [**maptalks-plugin**](https://github.com/maptalks/maptalks-plugin), you can also use your own structure you familiar with.
 
 # Index
 
@@ -89,7 +89,7 @@ You can use maptalks's [eslint rules](https://github.com/maptalks/eslint-config-
 
 After finishing your code writing, you can use gulp script to build your source files and package them for distribution.
 
-*maptalks-plugin* provides a `gulpfile.js` to automate these tasks.
+**maptalks-plugin** provides a `gulpfile.js` to automate these tasks.
 
 The predefined tasks in gulpfile for building are:
 
@@ -97,7 +97,7 @@ The predefined tasks in gulpfile for building are:
 ```shell
 gulp build
 ```
-*maptalks-plugin* uses babel for ES5 transpiling and rollup for packaging, sources files will be transpiled and packaged to `maptalks.myplugin.js` in "./dist" folder.
+**maptalks-plugin** uses babel for ES5 transpiling and rollup for packaging, sources files will be transpiled and packaged to `maptalks.myplugin.js` in "./dist" folder.
 
 * Compress and gzip
 ```shell
@@ -116,7 +116,7 @@ Test is required for a high-quality project.
 
 You can choose any testing framework to write your tests. [maptalks.js](https://github.com/maptalks/maptalks.js) and some plugins use [mocha](https://mochajs.org/) and [karma](https://karma-runner.github.io/). You can take a look if interested.
 
-`maptalks-build-helpers` in *maptalks-plugin*'s devDependencies adds karma in default as a devDependency, and provides a utility class `TestHelper` to run karma.
+`maptalks-build-helpers` in **maptalks-plugin**'s devDependencies adds karma in default as a devDependency, and provides a utility class `TestHelper` to run karma.
 
 In gulpfile.js, there are 2 commented tasks for testing:
 
