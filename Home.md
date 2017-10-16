@@ -86,7 +86,7 @@ import * as maptalks from 'maptalks';
 //plugin's classes should be imported directly like
 import { ThreeLayer } from 'maptalks.three';
 
-const map = new Map(canvas, {
+const map = new maptalks.Map(canvas, {
   center : [0, 0],
   zoom : 1
 });
