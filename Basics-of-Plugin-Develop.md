@@ -51,7 +51,7 @@ maptalks is an object oriented javascript library, organized with [classes](http
 
 If you are not familiar with object oriented javascript, you can read this article to have a basic overview before you start.
 
-* [Introduction to Object-Oriented JavaScript]https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
+* [Introduction to Object-Oriented JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
 
 ## maptalks.Class
 
