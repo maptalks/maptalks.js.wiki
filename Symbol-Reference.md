@@ -94,6 +94,8 @@ The following is a complete list of the symbol properties.
             <li>lineJoin</li>
             <li>lineCap</li>
             <li>linePatternFile</li>
+            <li>lineDx</li>
+            <li>lineDy</li>
           </ul>
           <ul>
             <li>polygonFill</li>
@@ -572,6 +574,22 @@ Default Value: none
 
 
 An image file to be repeated and warped along a line. Any format that HTML Image can accept.
+* * *
+
+##### lineDx ``float``
+
+Default Value: ``0`` _(Line will not be displaced.)_
+
+Displace line by fixed amount, in pixels, +/- along the X axis. 
+
+* * *
+
+##### lineDy ``float``
+
+Default Value: ``0`` _(Line will not be displaced.)_
+
+Displace line by fixed amount, in pixels, +/- along the Y axis. 
+
 * * *
 
 ##### polygonFill `color`
