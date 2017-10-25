@@ -3,6 +3,7 @@
 * [[Introduction of layer|layer]]
 * [[Introduction of Tile System|tile-system]]
 * [[Symbol Reference|symbol-reference]]
+* [[Server Side Rendering|server-side-rendering]]
 
 ### Plugin Develop
 
@@ -20,6 +21,7 @@
 * [[图层|图层]]
 * [[Tile System介绍|tile-system]]
 * [[样式参考|symbol-reference]]
+* [[服务端渲染|server-side-rendering]]
 
 ### 插件开发
 * [[基础知识|基础知识]]
