@@ -1,8 +1,6 @@
-**maptalks** supports server side rendering in node environment (>= 4.x). It is very useful for server-side applications like pdf docs generation, etc.
+**maptalks** supports SSR(server-side rendering) in node environment (>= 4.x). It is very useful for server-side applications like pdf docs generation, etc.
 
-It's not very different from in browser.
-
-All you need to do is to initialize a map instance in a canvas-compatible container(e.g. [node-canvas](https://github.com/Automattic/node-canvas)) just like below:
+SSR is not very different from in browser. All you need to do is to initialize a map instance in a canvas-compatible container(e.g. [node-canvas](https://github.com/Automattic/node-canvas)) just like below:
 
 ```javascript
 const maptalks = require('maptalks');
