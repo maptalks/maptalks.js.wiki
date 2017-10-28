@@ -1,4 +1,4 @@
-**maptalks** supports server side rendering in node environment (>= 4.x). It is very useful for server-side applications like pdf generation, etc.
+**maptalks** supports server side rendering in node environment (>= 4.x). It is very useful for server-side applications like pdf docs generation, etc.
 
 It's not very different from in browser.
 
