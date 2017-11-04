@@ -10,11 +10,11 @@ This wiki focuses on advanced topics like guides of plugin development. For stud
 
 ## Resources
 
-* [Web Site](https://maptalks.org)
+* [Web Site](http://maptalks.org)
 * [Examples](https://maptalks.github.io/examples/en/map/load/)
 * [API Reference](https://maptalks.github.io/maptalks.js/api/0.x/Map.html)
 * [Docs](https://github.com/maptalks/maptalks.js/wiki)
-* [Plugins](https://maptalks.org/plugins.html)
+* [Plugins](http://maptalks.org/plugins.html)
 
 ## Install
 
