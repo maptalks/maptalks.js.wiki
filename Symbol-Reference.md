@@ -39,6 +39,8 @@ The following is a complete list of the symbol properties.
            <li> markerHeight </li>
            <li> markerDx </li>
            <li> markerDy </li>
+           <li> markerHorizontalAlignment </li>
+           <li> markerVerticalAlignment </li>
            <li> markerPlacement </li>
            <li> markerRotation </li>
           </ul>
@@ -186,6 +188,26 @@ Displace marker by fixed amount, in pixels, +/- along the X axis. A positive val
 Default Value: ``0`` _(Marker will not be displaced.)_
 
 Displace marker by fixed amount, in pixels, +/- along the Y axis. A positive value will shift the marker down.
+
+***
+
+##### markerHorizontalAlignment ``keyword``
+
+``left middle right``
+
+Default Value: ``middle`` for markerFile, ``middle`` or ``top`` for different markerType
+
+The marker's horizontal alignment from it's centerpoint. 
+
+***
+
+##### markerVerticalAlignment ``keyword``
+
+``top middle bottom``
+
+Default Value: ``bottom`` for markerFile, ``middle`` or ``bottom`` for different markerType
+
+The marker's vertical alignment from it's centerpoint. 
 
 ***
 
@@ -481,7 +503,7 @@ The text's horizontal alignment from it's centerpoint.
 
 Default Value: ``middle``
 
-Position of label relative to point position.
+The text's vertical alignment from it's centerpoint. 
 
 ***
 
