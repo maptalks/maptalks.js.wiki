@@ -30,3 +30,6 @@
 * [[创建新的UIComponent|create-new-ui-component]]
 * [[创建新的Control|create-new-control]]
 * [[创建新的Map Tool|create-new-map-tool]]
+
+### 其他
+* [[API文档翻译指南|API文档翻译指南]]
