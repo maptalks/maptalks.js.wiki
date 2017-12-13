@@ -1,9 +1,9 @@
 目前maptalks的API文档是通过代码注释自动生成的，文档生成工具是[JSDOC 3](http://usejsdoc.org/)，api文档的模板是[maptalks-jsdoc](https://github.com/fuzhenn/maptalks-jsdoc)
 
 为API文档添加中文翻译的步骤：
-* fork一份maptalks.js
-* 在fork后的maptalks.js项目中新建一个分支，例如叫zh-CN
-* 在源代码中添加中文翻译，例如：
+* fork maptalks.js仓库到自己的账号下
+* 在fork后的maptalks.js项目中新建一个分支，例如叫`zh-CN`
+* 为src目录里的源代码中添加中文翻译，例如：
 ```javascript
     /**
      * Get map's current zoom.
