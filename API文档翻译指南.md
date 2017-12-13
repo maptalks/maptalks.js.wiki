@@ -1,3 +1,5 @@
+很高兴你有兴趣参与maptalks的API文档翻译工作！
+
 目前maptalks的API文档是通过代码注释自动生成的，文档生成工具是[JSDOC 3](http://usejsdoc.org/)，api文档的模板是[maptalks-jsdoc](https://github.com/fuzhenn/maptalks-jsdoc)
 
 为API文档添加中文翻译的步骤：
