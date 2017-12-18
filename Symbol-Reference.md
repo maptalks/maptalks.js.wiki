@@ -83,6 +83,7 @@ The following is a complete list of the symbol properties.
             <li>textHorizontalAlignment</li>
             <li>textVerticalAlignment</li>
             <li>textAlign</li>
+            <li>textRotation</li>
             <li>textDx</li>
             <li>textDy</li>
           </ul>
@@ -516,6 +517,12 @@ Default Value: ``center``
 Define how text is justified.
 
 ***
+
+##### textRotation ``float``
+
+Default Value : ``none`` _(text will not rotate)_
+
+The degree that text rotates around text's placing point. The rotation begins at right side of X-axis (0 degree) and is in a counterclockwise direction.
 
 ##### textDx ``float``
 
