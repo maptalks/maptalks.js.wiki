@@ -517,6 +517,10 @@ Below are some useful properties and methods defined in [CanvasRenderer](https:/
   method, create private canvas and initialize it.
   A `canvascreate` event will be fired. 
 
+* `onCanvasCreate()`
+  
+  A callback method that will be called once layer's canvas is created.
+
 * `prepareCanvas()`
 
   method, prepare layer's canvas:
