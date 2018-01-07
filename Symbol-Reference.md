@@ -22,6 +22,10 @@ Maptalks's symbol system is inspired by [CartoCSS](https://github.com/mapbox/car
 The following is a complete list of the symbol properties.
 
 * opacity
+* shadowBlur
+* shadowColor
+* shadowOffsetX
+* shadowOffsetY
 
 <div>
 <table>
@@ -144,11 +148,43 @@ The following is a complete list of the symbol properties.
 
 ## All
 
-##### opacity ``number``
+##### opacity ``float``
 
 Default Value : ``1``
 
 The overall opacity of the geometry.
+
+***
+
+##### shadowBlur ``number``
+
+Default Value : ``0``
+
+level of the shadow around the geometry, see [MDN's explanation](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/shadowBlur)
+
+***
+
+##### shadowColor ``color``
+
+Default Value : ``black``
+
+color of the shadow around the geometry, a CSS style color
+
+***
+
+##### shadowOffsetX ``float``
+
+Default Value : ``0``
+
+A float specifying the distance that the shadow will be offset in horizontal distance.
+
+***
+
+##### shadowOffsetY ``float``
+
+Default Value : ``0``
+
+A float specifying the distance that the shadow will be offset in vertical distance.
 
 ## Marker Common Properties
 
