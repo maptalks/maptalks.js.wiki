@@ -282,8 +282,6 @@ Values of ``markerFile`` can be anything that HTML Image element supported:
 
 ``ellipse cross x diamond bar square triangle pin pie``
 
-Default Value: ``ellipse`` _(The marker shape is an ellipse.)_
-
 The vector marker's shape.
 
 ***
