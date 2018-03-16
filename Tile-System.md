@@ -49,7 +49,7 @@ And here are 2 common used projection systems:
 
 ``EPSG:3857``: AKA web-mercator projection, the most common used by google map/bing/osm/mapbox and more.
 
-``EPSG:4326``: A simple projection, it uses geographic coordinate directly as the projected coordinate without any projection.
+``EPSG:4326``: A simple [Plate Carrée](http://desktop.arcgis.com/en/arcmap/10.3/guide-books/map-projections/plate-carr-e.htm), it uses geographic coordinate directly as the projected coordinate without any projection.
 
 ### Pixel Coordinate
 
@@ -86,7 +86,7 @@ Meaning of each digit is:
 
 ``sx`` : Order of tile.x from left to right. 1 : increase, -1 : decrease
 
-``sy`` : Order of tile.y from top to bottom. 1 : increase, -1 : decrease
+``sy`` : Order of tile.y from bottom to top. 1 : increase, -1 : decrease
 
 ``ox`` : Pixel coordinate's origin x for tile coordinate.
 
@@ -116,7 +116,7 @@ Examples of tile systems in maptalks:
 ```
 
 ```javascript
-    //tianditu's tile service, a service based on EPSG:4326 projection
+    //tianditu's tile service, a service based on EPSG:4326
     new maptalks.TileLayer("tdt",{
         tileSystem : [1,-1,-180,90],
         urlTemplate:'http://t{s}.tianditu.com/DataServer?T=cva_c&x={x}&y={y}&l={z}',
