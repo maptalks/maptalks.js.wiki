@@ -7,7 +7,7 @@
 <!--拷贝以下部分，填入内容-->
     <tr>
         <td>grayscale(100%)</td>
-        <td><img src="https://github.com/smalldemon/mygit/blob/master/image/maptheme/gray.png" /></td>
+        <td><img src="https://user-images.githubusercontent.com/23255131/39863333-ee69ccb0-5478-11e8-8115-7f50d29eee18.png" /></td>
     </tr>
     <tr>
         <td>sepia(100%) invert(90%)</td>
