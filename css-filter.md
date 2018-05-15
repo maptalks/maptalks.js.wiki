@@ -1,4 +1,3 @@
-<h5>规范图片尺寸500*120</h5>
 <table>
   <tbody>
     <tr style="align:center;">
